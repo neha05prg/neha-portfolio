@@ -36,14 +36,17 @@ export default function Hero({ ready, onResume }) {
           <span className="sr-only">{profile.name}</span>
           <span aria-hidden="true" className="flex flex-wrap">
             {letters.map((letter, index) => (
-              <span key={`${letter}-${index}`} className="inline-block overflow-hidden pb-2">
+              <span 
+                key={`${letter}-${index}`} 
+                className={`inline-block overflow-hidden pb-2 ${letter === ' ' ? 'w-[0.35em]' : ''}`}
+              >
                 <motion.span
                   className="inline-block"
                   initial={{ y: "110%" }}
                   animate={ready ? { y: "0%" } : { y: "110%" }}
                   transition={{ duration: 0.95, ease, delay: 0.08 + index * 0.045 }}
                 >
-                  {letter}
+                  {letter === ' ' ? '\u00A0' : letter}
                 </motion.span>
               </span>
             ))}

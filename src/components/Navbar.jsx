@@ -62,8 +62,7 @@ export default function Navbar() {
       >
         <div className="mx-auto flex h-20 max-w-[1400px] items-center justify-between px-5 md:px-10">
           <a href="#top" className="font-display text-2xl tracking-wide text-cream">
-            <span>NEHA</span>
-            <span className="ml-2">S</span>
+            NEHA.S
           </a>
           <nav className="hidden items-center gap-7 lg:flex" aria-label="Primary">
             {nav.map((item) => (

@@ -6,7 +6,7 @@
  */
 export const profile = {
   name: "Neha S",
-  mark: "NEHA S",
+  mark: "NEHA.S",
   email: "nehasdevadiga5@gmail.com",
   resume: `${import.meta.env.BASE_URL}Neha-S-Resume.pdf`,
   portrait: `${import.meta.env.BASE_URL}portrait.jpg`,
